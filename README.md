@@ -2,6 +2,8 @@
 
 - [uictl-mac-mcp](https://github.com/ByronJones-Elsevier/uictl-mac-mcp) MacOs version
 - [uictl-win-mcp](https://github.com/ByronJones-Elsevier/uictl-win-mcp) Windows version
+- [uictl-linux-mcp](https://github.com/ByronJones-Elsevier/uictl-linux-mcp) Linux version
+
 
 A Windows command-line tool (and MCP server) for finding, inspecting, and
 driving running GUI applications — built so a coding agent (Claude Code or
